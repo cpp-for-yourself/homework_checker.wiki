@@ -71,8 +71,8 @@ Scanning dependencies of target gtest
 [ 20%] Linking CXX static library ../../lib/libgtest.a
 [ 20%] Built target gtest
 Scanning dependencies of target gtest_main
-[ 30%] Building CXX object googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
 Scanning dependencies of target gmock
+[ 30%] Building CXX object googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
 [ 40%] Building CXX object googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
 [ 50%] Linking CXX static library ../../lib/libgtest_main.a
 [ 50%] Built target gtest_main
@@ -115,7 +115,7 @@ test 1
 1: [----------] 1 test from TestDummy (0 ms total)
 1: 
 1: [----------] Global test environment tear-down
-1: [==========] 1 test from 1 test suite ran. (1 ms total)
+1: [==========] 1 test from 1 test suite ran. (0 ms total)
 1: [  PASSED  ] 0 tests.
 1: [  FAILED  ] 1 test, listed below:
 1: [  FAILED  ] TestDummy.AlwaysFail
