@@ -1,3 +1,5 @@
+## Test is running
+![](progress.gif)
 # Test results
 | Homework Name | Task Name | Test Name | Result |
 |---|---|---|:---:|
