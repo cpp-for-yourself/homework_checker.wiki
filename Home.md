@@ -1,4 +1,5 @@
 ![](progress.gif)
+![](progress.gif)
 # Test results
 | Homework Name | Task Name | Test Name | Result |
 |---|---|---|:---:|
