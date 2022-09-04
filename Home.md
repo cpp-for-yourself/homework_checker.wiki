@@ -107,8 +107,8 @@ Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
 [ 10%] Building CXX object googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
 [ 20%] Linking CXX static library ../../lib/libgtest.a
 [ 20%] Built target gtest
-[ 30%] Building CXX object googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
-[ 40%] Building CXX object googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 30%] Building CXX object googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 40%] Building CXX object googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
 [ 50%] Linking CXX static library ../../lib/libgtest_main.a
 [ 50%] Built target gtest_main
 [ 60%] Building CXX object tests/CMakeFiles/my_tests.dir/test_dummy.cpp.o
