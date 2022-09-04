@@ -149,7 +149,7 @@ test 1
 1: [----------] 1 test from TestDummy (0 ms total)
 1: 
 1: [----------] Global test environment tear-down
-1: [==========] 1 test from 1 test suite ran. (0 ms total)
+1: [==========] 1 test from 1 test suite ran. (1 ms total)
 1: [  PASSED  ] 0 tests.
 1: [  FAILED  ] 1 test, listed below:
 1: [  FAILED  ] TestDummy.AlwaysFail
